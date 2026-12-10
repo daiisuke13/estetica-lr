@@ -8,7 +8,7 @@
     name="description"
     content="Estética LR: detalhamento técnico, lavagem segura de pH neutro, polimento de carenagens, limpeza de relação e vitrificação cerâmica para motos."
   />
-  <meta name="theme-color" content="#0f1419" />
+  <meta name="theme-color" content="#0b0f13" />
 
   <!-- Tipografia Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -33,7 +33,8 @@
     <div class="container header-inner">
       <a href="#inicio" class="brand" aria-label="Estética LR - Início">
         <span class="brand-mark">LR</span>
-        <span class="brand-text">Estética <span>LR</span></span>
+        <span class="brand-text">Estética LR</span>
+        <span class="brand-tag">Motos</span>
       </a>
 
       <nav aria-label="Navegação principal">
@@ -103,148 +104,142 @@
 
   <main>
     <!-- ====================================================================
-         HERO SECTION — CARROSSEL ESCALONADO (Estilo 3ª imagem enviada)
+         HERO SECTION — GARAGE TECH + LIQUID GLASS SUTIL + 4 CARDS DESTAQUE
          ==================================================================== -->
     <section class="hero" id="inicio">
       <div class="container">
-        <div class="hero-top" data-reveal>
-          <span class="hero-eyebrow">Estética Automotiva Especializada em Motos</span>
-          <h1 class="hero-title">
-            Cuidado técnico para sua moto <span class="highlight">rodar impecável.</span>
-          </h1>
-          <p class="hero-desc">
-            Lavagem de pH neutro, polimento de precisão, limpeza segura de relação e vitrificação cerâmica — feito sob medida para a mecânica e acabamento de cada motocicleta.
-          </p>
-        </div>
+        <div class="hero-split">
+          <!-- Coluna Esquerda -->
+          <div class="hero-content" data-reveal>
+            <span class="hero-eyebrow">Estética Automotiva Especializada em Motos</span>
 
-        <div class="hero-meta-bar" data-reveal style="--reveal-delay: 80ms;">
-          <div class="hero-stats">
-            <div class="hero-stat">
-              <span>Especialidade</span>
-              <strong>100% MOTOCICLETAS</strong>
-            </div>
-            <div class="hero-stat">
-              <span>Padrão de entrega</span>
-              <strong>pH NEUTRO &amp; CERÂMICA 9H</strong>
-            </div>
-          </div>
+            <h1 class="hero-title">
+              Cuidado técnico para sua moto <span class="highlight">rodar impecável.</span>
+            </h1>
 
-          <div class="hero-actions">
-            <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
-            <a href="#agendar" class="btn-pill-circle">
-              <span>Agendar cuidado</span>
-              <span class="btn-pill-circle__dot" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <p class="hero-desc">
+              Lavagem de pH neutro, polimento de precisão, limpeza técnica de relação e vitrificação cerâmica 9H — feito sob medida para a mecânica e acabamento de cada motocicleta.
+            </p>
+
+            <!-- 2 Mini-cards Liquid Glass -->
+            <div class="hero-specs">
+              <div class="hero-spec-card">
+                <span class="hero-spec-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="5.5" cy="17.5" r="3.5"></circle>
+                    <circle cx="18.5" cy="17.5" r="3.5"></circle>
+                    <path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>100% MOTOCICLETAS</strong>
+                  <span>Especialidade Exclusiva</span>
+                </div>
+              </div>
+
+              <div class="hero-spec-card">
+                <span class="hero-spec-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <strong>PADRÃO 9H CERÂMICA</strong>
+                  <span>pH Neutro &amp; Proteção UV</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#agendar" class="btn btn-lime">
+                Agendar Cuidado
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="7" y1="17" x2="17" y2="7"></line>
                   <polyline points="7 7 17 7 17 17"></polyline>
                 </svg>
-              </span>
-            </a>
+              </a>
+              <a href="#servicos" class="btn btn-ghost">Ver Serviços</a>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Vitrine Liquid Glass + Callouts Técnicos -->
+          <div class="hero-showcase" data-reveal style="--reveal-delay: 100ms;">
+            <div class="hero-showcase__inner">
+              <span class="hud-corner hud-corner--tl" aria-hidden="true"></span>
+              <span class="hud-corner hud-corner--tr" aria-hidden="true"></span>
+              <span class="hud-corner hud-corner--bl" aria-hidden="true"></span>
+              <span class="hud-corner hud-corner--br" aria-hidden="true"></span>
+
+              <span class="hud-tag hud-tag--1">Vitrificação 9H</span>
+              <span class="hud-tag hud-tag--2">Proteção Cerâmica</span>
+              <span class="hud-tag hud-tag--3">Detalhamento Técnico</span>
+
+              <img
+                src="assets/images/moto-z400-noite.jpg"
+                alt="Kawasaki Z400 verde e preta após detalhamento técnico e vitrificação na Estética LR"
+              />
+            </div>
           </div>
         </div>
-      </div>
 
-      <!-- Carrossel horizontal fluido com alturas escalonadas (loop contínuo) -->
-      <div class="hero-carousel" aria-label="Galeria em carrossel de entregas da Estética LR" data-reveal style="--reveal-delay: 140ms;">
-        <div class="hero-carousel__track">
-          <!-- Conjunto 1 -->
-          <figure class="hero-slide hero-slide--sm" data-lightbox-src="assets/images/moto-z400-acao.jpg" data-lightbox-caption="Protegida para a estrada contra sol, poeira e insetos.">
-            <img src="assets/images/moto-z400-acao.jpg" alt="Piloto acelerando moto cuidada pela Estética LR" />
-            <figcaption class="hero-slide__label">
-              <strong>Pronta pra Estrada</strong>
-              <span>Proteção UV &amp; Selante</span>
-            </figcaption>
-          </figure>
+        <!-- Faixa de 4 Cards de Destaque em Liquid Glass (usando as fotos reais) -->
+        <div class="hero-highlights">
+          <article class="highlight-card" data-reveal>
+            <div class="highlight-card__media">
+              <span class="highlight-pill">Motor &amp; Chassi</span>
+              <img src="assets/images/moto-z400-posto.jpg" alt="Detalhamento completo de motor e chassi de motocicleta" />
+            </div>
+            <div class="highlight-card__body">
+              <h3>Detalhamento Completo</h3>
+              <p>Limpeza minuciosa de motor, chassi, balança, radiador e cantos de carenagem.</p>
+              <button type="button" class="highlight-card__link" data-pick-service="Detalhamento Completo LR">
+                Saiba mais ↗
+              </button>
+            </div>
+          </article>
 
-          <figure class="hero-slide hero-slide--md" data-lightbox-src="assets/images/moto-z400-posto.jpg" data-lightbox-caption="Acabamento completo do tanque ao coletor de escapamento.">
-            <img src="assets/images/moto-z400-posto.jpg" alt="Perfil lateral completo da moto no posto à noite" />
-            <figcaption class="hero-slide__label">
-              <strong>Detalhamento Completo</strong>
-              <span>Motor, Chassi &amp; Escape</span>
-            </figcaption>
-          </figure>
+          <article class="highlight-card" data-reveal style="--reveal-delay: 60ms;">
+            <div class="highlight-card__media">
+              <span class="highlight-pill">Brilho &amp; Hidrorrepelência</span>
+              <img src="assets/images/moto-z400-noite.jpg" alt="Vitrificação cerâmica 9H com reflexo profundo" />
+            </div>
+            <div class="highlight-card__body">
+              <h3>Vitrificação Cerâmica 9H</h3>
+              <p>Revestimento cerâmico de alto brilho e proteção real contra sol, chuva e poeira.</p>
+              <button type="button" class="highlight-card__link" data-pick-service="Vitrificação Cerâmica 9H">
+                Saiba mais ↗
+              </button>
+            </div>
+          </article>
 
-          <figure class="hero-slide hero-slide--lg" data-lightbox-src="assets/images/moto-z400-noite.jpg" data-lightbox-caption="Reflexo profundo após polimento técnico e vitrificação cerâmica 9H.">
-            <img src="assets/images/moto-z400-noite.jpg" alt="Kawasaki Z400 verde e preta com farol aceso à noite" />
-            <figcaption class="hero-slide__label">
-              <strong>Vitrificação 9H</strong>
-              <span>Brilho &amp; Hidrorrepelência</span>
-            </figcaption>
-          </figure>
+          <article class="highlight-card" data-reveal style="--reveal-delay: 120ms;">
+            <div class="highlight-card__media">
+              <span class="highlight-pill">pH Neutro &amp; Ar Forçado</span>
+              <img src="assets/images/moto-z400-dia.jpg" alt="Lavagem técnica segura de pH neutro sob luz natural" />
+            </div>
+            <div class="highlight-card__body">
+              <h3>Lavagem Técnica pH Neutro</h3>
+              <p>Snow foam de pré-lavagem, pincelamento suave e secagem sem toque no verniz.</p>
+              <button type="button" class="highlight-card__link" data-pick-service="Manutenção Estética">
+                Saiba mais ↗
+              </button>
+            </div>
+          </article>
 
-          <figure class="hero-slide hero-slide--md" data-lightbox-src="assets/images/moto-z400-dia.jpg" data-lightbox-caption="Lavagem técnica sob luz solar: rodas, balança e relação impecáveis.">
-            <img src="assets/images/moto-z400-dia.jpg" alt="Kawasaki Z400 sob luz do dia mostrando acabamento" />
-            <figcaption class="hero-slide__label">
-              <strong>Lavagem Técnica</strong>
-              <span>pH Neutro &amp; Ar Forçado</span>
-            </figcaption>
-          </figure>
-
-          <figure class="hero-slide hero-slide--sm" data-lightbox-src="assets/images/motos-grupo.jpg" data-lightbox-caption="Naked, Esportiva, Street, Custom e Big Trail com cuidado dedicado.">
-            <img src="assets/images/motos-grupo.jpg" alt="Grupo de motos esportivas e nakeds alinhadas" />
-            <figcaption class="hero-slide__label">
-              <strong>Todas as Categorias</strong>
-              <span>@l.rezende01</span>
-            </figcaption>
-          </figure>
-
-          <!-- Conjunto 2 (duplicado para loop contínuo sem cortes) -->
-          <figure class="hero-slide hero-slide--sm" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-acao.jpg" data-lightbox-caption="Protegida para a estrada contra sol, poeira e insetos.">
-            <img src="assets/images/moto-z400-acao.jpg" alt="" />
-            <figcaption class="hero-slide__label">
-              <strong>Pronta pra Estrada</strong>
-              <span>Proteção UV &amp; Selante</span>
-            </figcaption>
-          </figure>
-
-          <figure class="hero-slide hero-slide--md" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-posto.jpg" data-lightbox-caption="Acabamento completo do tanque ao coletor de escapamento.">
-            <img src="assets/images/moto-z400-posto.jpg" alt="" />
-            <figcaption class="hero-slide__label">
-              <strong>Detalhamento Completo</strong>
-              <span>Motor, Chassi &amp; Escape</span>
-            </figcaption>
-          </figure>
-
-          <figure class="hero-slide hero-slide--lg" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-noite.jpg" data-lightbox-caption="Reflexo profundo após polimento técnico e vitrificação cerâmica 9H.">
-            <img src="assets/images/moto-z400-noite.jpg" alt="" />
-            <figcaption class="hero-slide__label">
-              <strong>Vitrificação 9H</strong>
-              <span>Brilho &amp; Hidrorrepelência</span>
-            </figcaption>
-          </figure>
-
-          <figure class="hero-slide hero-slide--md" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-dia.jpg" data-lightbox-caption="Lavagem técnica sob luz solar: rodas, balança e relação impecáveis.">
-            <img src="assets/images/moto-z400-dia.jpg" alt="" />
-            <figcaption class="hero-slide__label">
-              <strong>Lavagem Técnica</strong>
-              <span>pH Neutro &amp; Ar Forçado</span>
-            </figcaption>
-          </figure>
-
-          <figure class="hero-slide hero-slide--sm" aria-hidden="true" data-lightbox-src="assets/images/motos-grupo.jpg" data-lightbox-caption="Naked, Esportiva, Street, Custom e Big Trail com cuidado dedicado.">
-            <img src="assets/images/motos-grupo.jpg" alt="" />
-            <figcaption class="hero-slide__label">
-              <strong>Todas as Categorias</strong>
-              <span>@l.rezende01</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="container">
-        <div class="hero-trust-row">
-          <span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            Sem pagamento online
-          </span>
-          <span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            Avaliação por categoria e estado
-          </span>
-          <span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            Atendimento direto via <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-lime); font-weight: 600;">@l.rezende01</a>
-          </span>
+          <article class="highlight-card" data-reveal style="--reveal-delay: 180ms;">
+            <div class="highlight-card__media">
+              <span class="highlight-pill">Proteção UV &amp; Relação</span>
+              <img src="assets/images/moto-z400-acao.jpg" alt="Moto protegida pronta para rodar na estrada" />
+            </div>
+            <div class="highlight-card__body">
+              <h3>Relação, Rodas &amp; Escape</h3>
+              <p>Desengraxe seguro para retentores O-ring, lubrificação correta e revitalização.</p>
+              <button type="button" class="highlight-card__link" data-pick-service="Limpeza de Relação & Escape">
+                Saiba mais ↗
+              </button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1200,7 +1195,7 @@
                 href="https://www.instagram.com/l.rezende01/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-dark"
+                class="btn btn-lime"
               >
                 Chamar no Instagram
                 <svg class="arrow-diag" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
@@ -1262,7 +1257,7 @@
 
       <div class="footer-bottom">
         <span>© <span id="currentYear">2026</span> Estética LR — Estética Automotiva de Motos.</span>
-        <span>Atendimento com hora marcada • <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-lime);">@l.rezende01</a></span>
+        <span>Atendimento com hora marcada • <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-green);">@l.rezende01</a></span>
       </div>
     </div>
   </footer>
