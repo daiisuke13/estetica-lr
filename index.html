@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estética LR — Estética Automotiva Especializada em Motos</title>
+  <meta
+    name="description"
+    content="Estética LR: detalhamento técnico, lavagem segura de pH neutro, polimento de carenagens, limpeza de relação e vitrificação cerâmica para motos."
+  />
+  <meta name="theme-color" content="#0e100c" />
+
+  <!-- Tipografia Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de progresso de leitura -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- ======================================================================
+       HEADER FIXO
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Estética LR - Início">
+        <span class="brand-mark">LR</span>
+        <span class="brand-text">Estética <span>LR</span></span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#o-que-fazemos">O Que Fazemos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#padrao-lr">Nosso Estilo</a></li>
+          <li><a href="#galeria">Entregas</a></li>
+          <li><a href="#agendar">Agendar</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.instagram.com/l.rezende01/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn-ig"
+          aria-label="Instagram da Estética LR (@l.rezende01)"
+          title="Instagram @l.rezende01"
+        >
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <a href="#agendar" class="btn btn-lime btn-sm">
+          Agendar Cuidado
+          <svg class="arrow-diag" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav aria-label="Menu mobile">
+      <a href="#o-que-fazemos">O Que Fazemos <span>↗</span></a>
+      <a href="#servicos">Serviços <span>↗</span></a>
+      <a href="#padrao-lr">Nosso Estilo <span>↗</span></a>
+      <a href="#arsenal">Equipamentos <span>↗</span></a>
+      <a href="#galeria">Entregas Reais <span>↗</span></a>
+      <a href="#agendar">Agendar Cuidado <span>↗</span></a>
+      <a href="#duvidas">Dúvidas <span>↗</span></a>
+    </nav>
+
+    <div style="display: grid; gap: 0.75rem;">
+      <a href="#agendar" class="btn btn-lime" id="mobileDrawerCta">Solicitar Avaliação</a>
+      <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+        Seguir @l.rezende01 no Instagram
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         HERO SECTION — CARROSSEL ESCALONADO (Estilo 3ª imagem enviada)
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-top" data-reveal>
+          <span class="hero-eyebrow">Estética Automotiva Especializada em Motos</span>
+          <h1 class="hero-title">
+            Cuidado técnico para sua moto <span class="highlight">rodar impecável.</span>
+          </h1>
+          <p class="hero-desc">
+            Lavagem de pH neutro, polimento de precisão, limpeza segura de relação e vitrificação cerâmica — feito sob medida para a mecânica e acabamento de cada motocicleta.
+          </p>
+        </div>
+
+        <div class="hero-meta-bar" data-reveal style="--reveal-delay: 80ms;">
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span>Especialidade</span>
+              <strong>100% MOTOCICLETAS</strong>
+            </div>
+            <div class="hero-stat">
+              <span>Padrão de entrega</span>
+              <strong>pH NEUTRO &amp; CERÂMICA 9H</strong>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+            <a href="#agendar" class="btn-pill-circle">
+              <span>Agendar cuidado</span>
+              <span class="btn-pill-circle__dot" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carrossel horizontal fluido com alturas escalonadas (loop contínuo) -->
+      <div class="hero-carousel" aria-label="Galeria em carrossel de entregas da Estética LR" data-reveal style="--reveal-delay: 140ms;">
+        <div class="hero-carousel__track">
+          <!-- Conjunto 1 -->
+          <figure class="hero-slide hero-slide--sm" data-lightbox-src="assets/images/moto-z400-acao.jpg" data-lightbox-caption="Protegida para a estrada contra sol, poeira e insetos.">
+            <img src="assets/images/moto-z400-acao.jpg" alt="Piloto acelerando moto cuidada pela Estética LR" />
+            <figcaption class="hero-slide__label">
+              <strong>Pronta pra Estrada</strong>
+              <span>Proteção UV &amp; Selante</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--md" data-lightbox-src="assets/images/moto-z400-posto.jpg" data-lightbox-caption="Acabamento completo do tanque ao coletor de escapamento.">
+            <img src="assets/images/moto-z400-posto.jpg" alt="Perfil lateral completo da moto no posto à noite" />
+            <figcaption class="hero-slide__label">
+              <strong>Detalhamento Completo</strong>
+              <span>Motor, Chassi &amp; Escape</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--lg" data-lightbox-src="assets/images/moto-z400-noite.jpg" data-lightbox-caption="Reflexo profundo após polimento técnico e vitrificação cerâmica 9H.">
+            <img src="assets/images/moto-z400-noite.jpg" alt="Kawasaki Z400 verde e preta com farol aceso à noite" />
+            <figcaption class="hero-slide__label">
+              <strong>Vitrificação 9H</strong>
+              <span>Brilho &amp; Hidrorrepelência</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--md" data-lightbox-src="assets/images/moto-z400-dia.jpg" data-lightbox-caption="Lavagem técnica sob luz solar: rodas, balança e relação impecáveis.">
+            <img src="assets/images/moto-z400-dia.jpg" alt="Kawasaki Z400 sob luz do dia mostrando acabamento" />
+            <figcaption class="hero-slide__label">
+              <strong>Lavagem Técnica</strong>
+              <span>pH Neutro &amp; Ar Forçado</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--sm" data-lightbox-src="assets/images/motos-grupo.jpg" data-lightbox-caption="Naked, Esportiva, Street, Custom e Big Trail com cuidado dedicado.">
+            <img src="assets/images/motos-grupo.jpg" alt="Grupo de motos esportivas e nakeds alinhadas" />
+            <figcaption class="hero-slide__label">
+              <strong>Todas as Categorias</strong>
+              <span>@l.rezende01</span>
+            </figcaption>
+          </figure>
+
+          <!-- Conjunto 2 (duplicado para loop contínuo sem cortes) -->
+          <figure class="hero-slide hero-slide--sm" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-acao.jpg" data-lightbox-caption="Protegida para a estrada contra sol, poeira e insetos.">
+            <img src="assets/images/moto-z400-acao.jpg" alt="" />
+            <figcaption class="hero-slide__label">
+              <strong>Pronta pra Estrada</strong>
+              <span>Proteção UV &amp; Selante</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--md" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-posto.jpg" data-lightbox-caption="Acabamento completo do tanque ao coletor de escapamento.">
+            <img src="assets/images/moto-z400-posto.jpg" alt="" />
+            <figcaption class="hero-slide__label">
+              <strong>Detalhamento Completo</strong>
+              <span>Motor, Chassi &amp; Escape</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--lg" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-noite.jpg" data-lightbox-caption="Reflexo profundo após polimento técnico e vitrificação cerâmica 9H.">
+            <img src="assets/images/moto-z400-noite.jpg" alt="" />
+            <figcaption class="hero-slide__label">
+              <strong>Vitrificação 9H</strong>
+              <span>Brilho &amp; Hidrorrepelência</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--md" aria-hidden="true" data-lightbox-src="assets/images/moto-z400-dia.jpg" data-lightbox-caption="Lavagem técnica sob luz solar: rodas, balança e relação impecáveis.">
+            <img src="assets/images/moto-z400-dia.jpg" alt="" />
+            <figcaption class="hero-slide__label">
+              <strong>Lavagem Técnica</strong>
+              <span>pH Neutro &amp; Ar Forçado</span>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-slide hero-slide--sm" aria-hidden="true" data-lightbox-src="assets/images/motos-grupo.jpg" data-lightbox-caption="Naked, Esportiva, Street, Custom e Big Trail com cuidado dedicado.">
+            <img src="assets/images/motos-grupo.jpg" alt="" />
+            <figcaption class="hero-slide__label">
+              <strong>Todas as Categorias</strong>
+              <span>@l.rezende01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-trust-row">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Sem pagamento online
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Avaliação por categoria e estado
+          </span>
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Atendimento direto via <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-lime); font-weight: 600;">@l.rezende01</a>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 01 — O QUE FAZEMOS (Bloco Verde Oliva igual à 1ª imagem)
+         ==================================================================== -->
+    <section class="section-olive" id="o-que-fazemos">
+      <!-- Marca d'água vetorial estilizada (disco de freio de moto) -->
+      <svg class="olive-watermark" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="14" aria-hidden="true">
+        <circle cx="200" cy="200" r="172"></circle>
+        <circle cx="200" cy="200" r="118" stroke-dasharray="18 16"></circle>
+        <circle cx="200" cy="200" r="56"></circle>
+        <line x1="200" y1="28" x2="200" y2="144"></line>
+        <line x1="200" y1="256" x2="200" y2="372"></line>
+        <line x1="28" y1="200" x2="144" y2="200"></line>
+        <line x1="256" y1="200" x2="372" y2="200"></line>
+        <line x1="78" y1="78" x2="160" y2="160"></line>
+        <line x1="240" y1="240" x2="322" y2="322"></line>
+        <line x1="322" y1="78" x2="240" y2="160"></line>
+        <line x1="160" y1="240" x2="78" y2="322"></line>
+      </svg>
+
+      <div class="container">
+        <div class="section-header-olive" data-reveal>
+          <div>
+            <span class="section-kicker-dark">01 / Especialidades</span>
+            <h2 class="section-title-olive">O Que Nós Fazemos</h2>
+          </div>
+          <p class="section-subtitle-olive">
+            Três frentes pensadas exclusivamente para a mecânica, elétrica e acabamentos sensíveis de motocicletas.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" data-reveal style="--reveal-delay: 0ms;">
+            <div class="pillar-card__top">
+              <div class="pillar-card__img-wrap">
+                <img src="assets/images/moto-z400-dia.jpg" alt="Lavagem técnica e detalhamento de moto naked" loading="lazy" />
+              </div>
+            </div>
+            <div class="pillar-card__body">
+              <h3 class="pillar-card__title">Lavagem Técnica &amp; Detalhada</h3>
+              <p class="pillar-card__desc">
+                Pré-lavagem com snow foam de pH neutro, pincelamento de aletas, suspensão, pinças de freio e secagem com ar forçado sem marcar o verniz.
+              </p>
+              <div class="tech-badges">
+                <span class="tech-badge">pH Neutro</span>
+                <span class="tech-badge">Ar Forçado</span>
+                <span class="tech-badge">Relação</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pillar-card" data-reveal style="--reveal-delay: 90ms;">
+            <div class="pillar-card__top">
+              <div class="pillar-card__img-wrap">
+                <img src="assets/images/moto-z400-posto.jpg" alt="Polimento técnico de tanque e carenagens" loading="lazy" />
+              </div>
+            </div>
+            <div class="pillar-card__body">
+              <h3 class="pillar-card__title">Correção &amp; Polimento de Pintura</h3>
+              <p class="pillar-card__desc">
+                Remoção de marcas de lavagem, hologramas e opacidade em tanques, carenagens e bolhas com politrizes compactas de precisão.
+              </p>
+              <div class="tech-badges">
+                <span class="tech-badge">Corte &amp; Refino</span>
+                <span class="tech-badge">Lustro</span>
+                <span class="tech-badge">Mini Boina</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pillar-card" data-reveal style="--reveal-delay: 180ms;">
+            <div class="pillar-card__top">
+              <div class="pillar-card__img-wrap">
+                <img src="assets/images/moto-z400-noite.jpg" alt="Vitrificação cerâmica e proteção de plásticos e motor" loading="lazy" />
+              </div>
+            </div>
+            <div class="pillar-card__body">
+              <h3 class="pillar-card__title">Vitrificação &amp; Proteção</h3>
+              <p class="pillar-card__desc">
+                Coating cerâmico em pintura, plásticos texturizados, rodas e escapamento para repelir água, lama, raios UV e facilitar as próximas lavagens.
+              </p>
+              <div class="tech-badges">
+                <span class="tech-badge">Cerâmica 9H</span>
+                <span class="tech-badge">Proteção UV</span>
+                <span class="tech-badge">Hidrorrepelente</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Barra pílula preta de métricas (fiel à 1ª imagem) -->
+        <div class="metrics-pill" data-reveal>
+          <div class="metric-item">
+            <div class="metric-value" data-count="100" data-suffix="%">100%</div>
+            <div class="metric-label">Foco em Motos</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value" data-count="12" data-prefix="+">+12</div>
+            <div class="metric-label">Etapas de Inspeção</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value" data-count="0" data-prefix="">0</div>
+            <div class="metric-label">Produtos Ácidos / Solupan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 02 — CATÁLOGO DE SERVIÇOS (Ref. 2 DOM + Paleta LR)
+         ==================================================================== -->
+    <section class="section-dark" id="servicos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker">02 / Nossos Serviços</span>
+            <h2 class="section-title">
+              O Cuidado Certo.<br />Em Cada <span class="accent">Detalhe.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Da manutenção semanal pós-rolê até o rejuvenescimento completo com proteção cerâmica. Clique na seta de qualquer serviço para incluir no seu orçamento.
+          </p>
+        </div>
+
+        <div class="services-toolbar" data-reveal>
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar serviços por categoria">
+            <button class="filter-tab is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+            <button class="filter-tab" data-filter="lavagem" role="tab" aria-selected="false">Lavagem</button>
+            <button class="filter-tab" data-filter="pintura" role="tab" aria-selected="false">Pintura</button>
+            <button class="filter-tab" data-filter="protecao" role="tab" aria-selected="false">Proteção</button>
+            <button class="filter-tab" data-filter="mecanica" role="tab" aria-selected="false">Motor &amp; Relação</button>
+          </div>
+
+          <label class="search-box">
+            <span class="sr-only">Buscar serviço</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="serviceSearch" placeholder="Buscar serviço (ex: vitrificação, corrente...)" />
+          </label>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Serviço 1 -->
+          <article class="service-card" data-category="lavagem" data-service-id="manutencao-tecnica" data-reveal>
+            <div class="service-card__media">
+              <img src="assets/images/moto-z400-dia.jpg" alt="Lavagem de manutenção técnica em moto" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Lavagem</span>
+                <span class="badge-time">Aprox. 2h</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Manutenção Estética</h3>
+              <p class="service-card__desc">
+                Pré-lavagem química suave, shampoo de pH neutro, detalhamento de rodas e pinças, secagem sem toque e proteção selante rápida.
+              </p>
+              <ul class="service-card__list">
+                <li>Snow Foam</li>
+                <li>Pincelamento</li>
+                <li>Cera Selante</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  Conforme porte da moto
+                </div>
+                <button class="service-select-btn" data-pick-service="Manutenção Estética" aria-label="Incluir Manutenção Estética no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Serviço 2 -->
+          <article class="service-card" data-category="lavagem mecanica" data-service-id="detalhamento-completo" data-reveal style="--reveal-delay: 70ms;">
+            <div class="service-card__media">
+              <img src="assets/images/moto-z400-posto.jpg" alt="Detalhamento completo de moto com limpeza de motor" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Detalhamento</span>
+                <span class="badge-time">Aprox. 4h30</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Detalhamento Completo LR</h3>
+              <p class="service-card__desc">
+                Limpeza minuciosa de motor, balança, radiador, chassi, cantos de carenagem, descontaminação da pintura e condicionamento de plásticos e borrachas.
+              </p>
+              <ul class="service-card__list">
+                <li>Descontaminação</li>
+                <li>Motor &amp; Chassi</li>
+                <li>Plásticos UV</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  Ideal pós-estrada ou compra
+                </div>
+                <button class="service-select-btn" data-pick-service="Detalhamento Completo LR" aria-label="Incluir Detalhamento Completo LR no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Serviço 3 -->
+          <article class="service-card" data-category="pintura" data-service-id="tratamento-pintura" data-reveal style="--reveal-delay: 140ms;">
+            <div class="service-card__media">
+              <img src="assets/images/moto-z400-noite.jpg" alt="Polimento técnico em tanque e carenagens" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Pintura</span>
+                <span class="badge-time">Aprox. 6h</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Polimento Técnico de Pintura</h3>
+              <p class="service-card__desc">
+                Corte, refino e lustro em tanque, rabeta, para-lama e carenagens para devolver profundidade de cor e eliminar riscos superficiais de jaqueta e lavagem.
+              </p>
+              <ul class="service-card__list">
+                <li>Remove Swirls</li>
+                <li>Brilho Espelhado</li>
+                <li>Inspeção LED</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  1 ou 2 etapas conforme verniz
+                </div>
+                <button class="service-select-btn" data-pick-service="Polimento Técnico de Pintura" aria-label="Incluir Polimento Técnico de Pintura no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Serviço 4 -->
+          <article class="service-card" data-category="protecao" data-service-id="vitrificacao" data-reveal>
+            <div class="service-card__media">
+              <img src="assets/images/moto-z400-acao.jpg" alt="Vitrificação cerâmica para pintura e plásticos de moto" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Proteção</span>
+                <span class="badge-time">Aprox. 1 dia</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Vitrificação Cerâmica 9H</h3>
+              <p class="service-card__desc">
+                Escudo cerâmico sobre pintura, carenagens foscas ou brilhantes e plásticos. Alta resistência contra sol, fezes de pássaros, insetos de rodovia e sujeira impregnada.
+              </p>
+              <ul class="service-card__list">
+                <li>Pintura &amp; Fosco</li>
+                <li>Hidrorrepelência</li>
+                <li>Alta Durabilidade</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  Cura controlada em estúdio
+                </div>
+                <button class="service-select-btn" data-pick-service="Vitrificação Cerâmica 9H" aria-label="Incluir Vitrificação Cerâmica 9H no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Serviço 5 -->
+          <article class="service-card" data-category="mecanica" data-service-id="relacao-corrente" data-reveal style="--reveal-delay: 70ms;">
+            <div class="service-card__media">
+              <img src="assets/images/moto-z400-dia.jpg" alt="Limpeza técnica de relação, corrente, coroa e escape" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Motor &amp; Relação</span>
+                <span class="badge-time">Aprox. 1h30</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Limpeza de Relação &amp; Escape</h3>
+              <p class="service-card__desc">
+                Desengraxe seguro de corrente, coroa e pinhão preservando retentores O-ring/X-ring, seguido de lubrificação correta e revitalização do coletor de escapamento.
+              </p>
+              <ul class="service-card__list">
+                <li>Seguro p/ O-Ring</li>
+                <li>Lubrificação Seca</li>
+                <li>Coletor &amp; Ponteira</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  Avulso ou combinado
+                </div>
+                <button class="service-select-btn" data-pick-service="Limpeza de Relação & Escape" aria-label="Incluir Limpeza de Relação e Escape no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Serviço 6 -->
+          <article class="service-card" data-category="protecao pintura" data-service-id="revitalizacao-plasticos" data-reveal style="--reveal-delay: 140ms;">
+            <div class="service-card__media">
+              <img src="assets/images/motos-grupo.jpg" alt="Revitalização de plásticos, faróis e bolha" loading="lazy" />
+              <div class="service-card__badges">
+                <span class="badge-cat">Proteção</span>
+                <span class="badge-time">Aprox. 2h</span>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Revitalização de Plásticos &amp; Bolha</h3>
+              <p class="service-card__desc">
+                Restauração do tom original de plásticos ressecados pelo sol (sem aspecto gorduroso) e polimento de transparência em bolhas, faróis e viseiras.
+              </p>
+              <ul class="service-card__list">
+                <li>Toque Seco</li>
+                <li>Restaura Cor</li>
+                <li>Farol &amp; Bolha</li>
+              </ul>
+              <div class="service-card__footer">
+                <div class="service-card__price">
+                  <strong>Sob avaliação</strong>
+                  Acabamento fosco de fábrica
+                </div>
+                <button class="service-select-btn" data-pick-service="Revitalização de Plásticos & Bolha" aria-label="Incluir Revitalização de Plásticos e Bolha no agendamento" title="Incluir no agendamento">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="services-empty" id="servicesEmpty">
+          Nenhum serviço encontrado para essa busca. Limpe o filtro para ver todas as opções.
+        </div>
+
+        <p class="services-note">
+          Valores e prazos variam conforme categoria, estado da pintura e nível de sujidade da motocicleta.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 03 — NOSSO ESTILO (Bento Editorial da 1ª imagem + Diferenciais DOM)
+         ==================================================================== -->
+    <section class="style-section" id="padrao-lr">
+      <div class="container">
+        <div class="style-top" data-reveal>
+          <h2 class="style-heading">
+            Nosso Estilo
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true">
+              <path d="M50 0L60 36L96 22L72 52L100 76L62 72L58 100L44 70L10 82L34 52L4 28L42 36L50 0Z"/>
+            </svg>
+          </h2>
+          <p class="style-statement">
+            E, acima de tudo, motos que saem com brilho profundo e mecânica respeitada.
+          </p>
+        </div>
+
+        <div class="bento-manifesto">
+          <div class="bento-row-1" data-reveal>
+            <div class="bento-row-1__photo">
+              <img src="assets/images/moto-z400-dia.jpg" alt="Acabamento lateral de moto esportiva" loading="lazy" />
+            </div>
+            <div class="bento-row-1__copy">
+              Brilho real. Iluminação técnica. Acabamento onde ninguém olha.
+              <span>Da pinça de freio aos parafusos do motor — nada fica mascarado com silicone barato.</span>
+            </div>
+            <div class="bento-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="7" y1="7" x2="17" y2="17"></line>
+                <polyline points="17 7 17 17 7 17"></polyline>
+              </svg>
+            </div>
+          </div>
+
+          <div class="bento-row-2">
+            <div class="bento-lime-box" data-reveal style="--reveal-delay: 60ms;">
+              <div class="bento-lime-box__img">
+                <img src="assets/images/moto-z400-acao.jpg" alt="Motociclista pilotando moto cuidada pela Estética LR" loading="lazy" />
+              </div>
+              <p>
+                A gente acredita que estética de moto não é só aparência — é preservação e orgulho de pilotar.
+              </p>
+            </div>
+
+            <div class="bento-dark-box" data-reveal style="--reveal-delay: 120ms;">
+              <img src="assets/images/moto-z400-noite.jpg" alt="Reflexo noturno na carenagem vitrificada" loading="lazy" />
+              <span class="bento-dark-box__tag">Reflexo &amp; Proteção Noturna</span>
+            </div>
+          </div>
+
+          <div class="bento-row-3" data-reveal style="--reveal-delay: 100ms;">
+            <p>
+              E é por isso que cada moto que entra na Estética LR passa por diagnóstico individual, produtos corretos por superfície e entrega revisada à luz técnica.
+            </p>
+            <div class="bento-row-3__img">
+              <img src="assets/images/motos-grupo.jpg" alt="Grupo de motos reunidas na cidade" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Pilares do Padrão LR (inspirado na ref. 4 DOM) -->
+        <div class="standards-grid">
+          <div class="standard-item" data-reveal>
+            <div class="standard-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            </div>
+            <h3>Avaliação individual</h3>
+            <p>Analisamos verniz, pintura fosca, adesivos e estado do motor antes de definir cada etapa.</p>
+          </div>
+
+          <div class="standard-item" data-reveal style="--reveal-delay: 60ms;">
+            <div class="standard-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            </div>
+            <h3>Zero agressão elétrica</h3>
+            <p>Proteção de conectores, painel e rolamentos. Pressão controlada e secagem com ar quente/frio.</p>
+          </div>
+
+          <div class="standard-item" data-reveal style="--reveal-delay: 120ms;">
+            <div class="standard-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <h3>Acabamento toque seco</h3>
+            <p>Plásticos, banco e pneus condicionados sem óleo escorregadio — segurança total nas curvas.</p>
+          </div>
+
+          <div class="standard-item" data-reveal style="--reveal-delay: 180ms;">
+            <div class="standard-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </div>
+            <h3>Contato direto</h3>
+            <p>Você fala direto com quem cuida da sua moto e acompanha a evolução pelo Instagram.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 04 — ARSENAL PROFISSIONAL (Ref. 6 "A Escolha do Profissional")
+         ==================================================================== -->
+    <section class="section-dark section-dark--alt" id="arsenal">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker">03 / Técnica &amp; Equipamentos</span>
+            <h2 class="section-title">
+              A Escolha do <span class="accent">Profissional.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Resultado de alto padrão não acontece com esponja comum. Usamos ferramental dedicado para cada superfície da moto.
+          </p>
+        </div>
+
+        <div class="arsenal-grid">
+          <div class="arsenal-card" data-reveal>
+            <span class="arsenal-card__num">01</span>
+            <h3>Snow Foam</h3>
+            <p>Espuma densa de pré-lavagem que solta terra e insetos antes do contato físico com a pintura.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 50ms;">
+            <span class="arsenal-card__num">02</span>
+            <h3>Microfibras 400+ GSM</h3>
+            <p>Pano distinto para pintura, motor e rodas — zero contaminação cruzada e zero riscos.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 100ms;">
+            <span class="arsenal-card__num">03</span>
+            <h3>Pincéis de Detalhe</h3>
+            <p>Cerdas macias específicas para painel, comandos de guidão, aletas do motor e parafusos.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 150ms;">
+            <span class="arsenal-card__num">04</span>
+            <h3>Mini Politriz</h3>
+            <p>Boinas de 1 a 3 polegadas para corrigir recortes estreitos de carenagens, rabeta e tanque.</p>
+          </div>
+          <div class="arsenal-card" data-reveal>
+            <span class="arsenal-card__num">05</span>
+            <h3>Soprador Térmico</h3>
+            <p>Expulsa água escondida em retrovisores, carenagens, pinças e chicotes sem encostar pano.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 50ms;">
+            <span class="arsenal-card__num">06</span>
+            <h3>Desengraxante Seguro</h3>
+            <p>Remove graxa velha da relação e balança sem ressecar borrachas ou retentores da corrente.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 100ms;">
+            <span class="arsenal-card__num">07</span>
+            <h3>Coating Cerâmico</h3>
+            <p>Selantes e vitrificadores de alta resistência térmica e UV para pintura, motor e plásticos.</p>
+          </div>
+          <div class="arsenal-card" data-reveal style="--reveal-delay: 150ms;">
+            <span class="arsenal-card__num">08</span>
+            <h3>Iluminação Técnica</h3>
+            <p>Inspeção com luz de alto IRC para revelar micro-riscos e garantir entrega impecável.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 05 — GALERIA REAL + AVALIAÇÕES (Ref. 4 DOM)
+         ==================================================================== -->
+    <section class="section-dark" id="galeria">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker">04 / Dentro da Estética LR</span>
+            <h2 class="section-title">
+              Cuidado Real.<br />Em Cada <span class="accent">Entrega.</span>
+            </h2>
+          </div>
+          <a
+            href="https://www.instagram.com/l.rezende01/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost btn-sm"
+          >
+            @l.rezende01
+            <svg class="arrow-diag" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--wide" data-lightbox-src="assets/images/motos-grupo.jpg" data-lightbox-caption="Comunidade duas rodas — motos cuidadas para rodar em grupo com destaque." data-reveal>
+            <img src="assets/images/motos-grupo.jpg" alt="Encontro de motos esportivas e nakeds alinhadas" loading="lazy" />
+            <figcaption class="gallery-card__overlay">
+              <div class="gallery-card__caption">
+                Comunidade Duas Rodas
+                <span>Naked, Esportiva e Street prontas pro rolê</span>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">↗</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--tall" data-lightbox-src="assets/images/moto-z400-noite.jpg" data-lightbox-caption="Reflexo noturno profundo após detalhamento completo e proteção de pintura." data-reveal style="--reveal-delay: 80ms;">
+            <img src="assets/images/moto-z400-noite.jpg" alt="Kawasaki Z400 à noite com pintura brilhante" loading="lazy" />
+            <figcaption class="gallery-card__overlay">
+              <div class="gallery-card__caption">
+                Reflexo Noturno
+                <span>Proteção e profundidade no verniz</span>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">↗</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--third" data-lightbox-src="assets/images/moto-z400-dia.jpg" data-lightbox-caption="Acabamento sob luz solar direta: motor, rodas, balança e escapamento limpos." data-reveal>
+            <img src="assets/images/moto-z400-dia.jpg" alt="Kawasaki Z400 sob luz do dia mostrando motor e rodas limpos" loading="lazy" />
+            <figcaption class="gallery-card__overlay">
+              <div class="gallery-card__caption">
+                Detalhe à Luz do Dia
+                <span>Motor, rodas e escape limpos</span>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">↗</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--third" data-lightbox-src="assets/images/moto-z400-posto.jpg" data-lightbox-caption="Cuidado que valoriza cada ângulo da moto — do tanque ao coletor." data-reveal style="--reveal-delay: 70ms;">
+            <img src="assets/images/moto-z400-posto.jpg" alt="Perfil lateral completo da moto no posto à noite" loading="lazy" />
+            <figcaption class="gallery-card__overlay">
+              <div class="gallery-card__caption">
+                Cuidado que Valoriza
+                <span>Preservação de pintura e plásticos</span>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">↗</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card gallery-card--third" data-lightbox-src="assets/images/moto-z400-acao.jpg" data-lightbox-caption="Protegida contra poeira, sol e insetos de estrada para rodar sem preocupação." data-reveal style="--reveal-delay: 140ms;">
+            <img src="assets/images/moto-z400-acao.jpg" alt="Piloto acelerando na estrada com moto verde e preta" loading="lazy" />
+            <figcaption class="gallery-card__overlay">
+              <div class="gallery-card__caption">
+                Pronta para a Estrada
+                <span>Proteção real contra sol e poeira</span>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">↗</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Prova Social / Depoimentos -->
+        <div class="testimonials-wrap" data-reveal>
+          <div>
+            <span class="section-kicker">Quem Confia na Estética LR</span>
+            <h3 class="section-title" style="font-size: clamp(1.5rem, 2.5vw, 2.1rem); margin-bottom: 0.5rem;">
+              O brilho fica.<br /><span class="accent">A confiança também.</span>
+            </h3>
+            <p class="section-lead" style="font-size: 0.88rem;">
+              Quem pilota sabe a diferença entre uma lavagem comum e um detalhamento feito por quem entende de moto.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p style="margin-top: 0.7rem;">
+                  “Entregou minha Z400 mais brilhosa que zero km. Limparam até os cantinhos do radiador e a relação ficou impecável sem respingar graxa na roda.”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <strong>Lucas Mendes</strong>
+                Kawasaki Z400
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p style="margin-top: 0.7rem;">
+                  “Fiz o detalhamento + vitrificação antes de viajar. Peguei chuva na volta e a sujeira praticamente saiu só na água. Vale cada centavo.”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <strong>Rafael Oliveira</strong>
+                Honda CB 650R
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div>
+                <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <p style="margin-top: 0.7rem;">
+                  “Atendimento direto e sem enrolação. O banco e os pneus não ficaram escorregando, tudo com acabamento seco e muito caprichado.”
+                </p>
+              </div>
+              <div class="testimonial-author">
+                <strong>Matheus Silva</strong>
+                Yamaha MT-07
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 06 — CONFIGURADOR DE AGENDAMENTO EXCLUSIVO ESTÉTICA LR
+         ==================================================================== -->
+    <section class="booking-section" id="agendar">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker">05 / Monte seu Atendimento</span>
+            <h2 class="section-title">
+              Personalize o Cuidado<br />da Sua <span class="accent">Moto.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Escolha o porte, marque os serviços desejados e acompanhe o resumo montado em tempo real para enviar direto no Direct do @l.rezende01.
+          </p>
+        </div>
+
+        <div class="booking-studio" data-reveal>
+          <div class="booking-studio__bar">
+            <div class="booking-studio__bar-title">
+              <span class="dot" aria-hidden="true"></span>
+              Estúdio de Orçamento LR
+            </div>
+            <span class="booking-studio__badge">Sem pagamento online • Confirmação direta no Instagram</span>
+          </div>
+
+          <div class="booking-studio__grid">
+            <!-- Coluna de seleção interativa -->
+            <div class="booking-builder">
+              <!-- Bloco 1: Porte da moto -->
+              <div class="builder-block">
+                <div class="builder-block__head">
+                  <div class="builder-block__title">
+                    <span class="builder-num">1</span>
+                    Categoria da moto
+                  </div>
+                  <span class="builder-hint">Toque para selecionar</span>
+                </div>
+
+                <div class="moto-type-grid" id="motoTypeGrid" role="radiogroup" aria-label="Categoria da motocicleta">
+                  <button type="button" class="moto-type-btn is-selected" data-category="Naked / Esportiva">
+                    <strong>Naked / Sport</strong>
+                    <span>Z400, MT, CB, Ninja</span>
+                  </button>
+                  <button type="button" class="moto-type-btn" data-category="Street / Scooter">
+                    <strong>Street / Scooter</strong>
+                    <span>CG, Fazer, PCX</span>
+                  </button>
+                  <button type="button" class="moto-type-btn" data-category="Big Trail / Adventure">
+                    <strong>Big Trail</strong>
+                    <span>Tiger, GS, XRE</span>
+                  </button>
+                  <button type="button" class="moto-type-btn" data-category="Custom / Cruiser">
+                    <strong>Custom</strong>
+                    <span>Harley, Meteor</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Bloco 2: Serviços em grade limpa (sem barra de rolagem) -->
+              <div class="builder-block">
+                <div class="builder-block__head">
+                  <div class="builder-block__title">
+                    <span class="builder-num">2</span>
+                    Serviços desejados
+                  </div>
+                  <span class="builder-hint">Pode combinar quantos quiser</span>
+                </div>
+
+                <div class="service-pick-grid" id="serviceChecklist">
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Manutenção Estética" data-hours="2" />
+                    <span class="service-pick-card__text">
+                      <strong>Manutenção Estética</strong>
+                      <span>Lavagem pH neutro + selante • ~2h</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Detalhamento Completo LR" data-hours="4.5" />
+                    <span class="service-pick-card__text">
+                      <strong>Detalhamento Completo LR</strong>
+                      <span>Motor, chassi e descontaminação • ~4h30</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Polimento Técnico de Pintura" data-hours="6" />
+                    <span class="service-pick-card__text">
+                      <strong>Polimento Técnico</strong>
+                      <span>Corte, refino e lustro em verniz • ~6h</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Vitrificação Cerâmica 9H" data-hours="8" />
+                    <span class="service-pick-card__text">
+                      <strong>Vitrificação Cerâmica 9H</strong>
+                      <span>Proteção pintura e plásticos • ~1 dia</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Limpeza de Relação & Escape" data-hours="1.5" />
+                    <span class="service-pick-card__text">
+                      <strong>Relação &amp; Escapamento</strong>
+                      <span>Desengraxe O-ring + coletor • ~1h30</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+
+                  <label class="service-pick-card">
+                    <input type="checkbox" value="Revitalização de Plásticos & Bolha" data-hours="2" />
+                    <span class="service-pick-card__text">
+                      <strong>Plásticos &amp; Bolha</strong>
+                      <span>Toque seco + farol/viseira • ~2h</span>
+                    </span>
+                    <span class="service-pick-card__check" aria-hidden="true">✓</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Bloco 3: Modelo e preferência -->
+              <div class="builder-block">
+                <div class="builder-block__head">
+                  <div class="builder-block__title">
+                    <span class="builder-num">3</span>
+                    Sua moto e preferência
+                  </div>
+                </div>
+
+                <div class="builder-fields-row">
+                  <div>
+                    <label class="field-label" for="motoModel">Modelo e ano</label>
+                    <input class="field-input" type="text" id="motoModel" placeholder="Ex: Kawasaki Z400 2023" />
+                  </div>
+                  <div>
+                    <label class="field-label" for="preferredDay">Melhor dia</label>
+                    <input class="field-input" type="text" id="preferredDay" placeholder="Ex: Sábado ou Sexta" />
+                  </div>
+                </div>
+
+                <label class="field-label">Período preferido</label>
+                <div class="period-pills" id="periodPills">
+                  <button type="button" class="period-pill is-selected" data-period="Manhã">Manhã</button>
+                  <button type="button" class="period-pill" data-period="Tarde">Tarde</button>
+                  <button type="button" class="period-pill" data-period="A combinar">A combinar</button>
+                </div>
+
+                <label class="field-label" for="motoNotes">Observações (opcional)</label>
+                <textarea class="field-textarea" id="motoNotes" rows="2" placeholder="Ex: Pintura fosca, riscos no tanque, pegou estrada de terra..."></textarea>
+              </div>
+            </div>
+
+            <!-- Painel lateral: Resumo ao Vivo -->
+            <aside class="booking-ticket" aria-label="Resumo do seu pedido">
+              <div>
+                <div class="ticket-head">
+                  <h3>Resumo do pedido</h3>
+                  <span class="ticket-time" id="ticketTime">0h estimadas</span>
+                </div>
+
+                <div class="ticket-meta" style="margin-top: 1rem;">
+                  <div class="ticket-meta-row">
+                    <span>Categoria</span>
+                    <strong id="ticketCategory">Naked / Esportiva</strong>
+                  </div>
+                  <div class="ticket-meta-row">
+                    <span>Moto</span>
+                    <strong id="ticketModel">A informar</strong>
+                  </div>
+                  <div class="ticket-meta-row">
+                    <span>Preferência</span>
+                    <strong id="ticketSchedule">A combinar • Manhã</strong>
+                  </div>
+                </div>
+
+                <div class="ticket-services" id="ticketServices" style="margin-top: 1rem;">
+                  <p class="ticket-empty">Selecione um ou mais serviços ao lado para montar seu orçamento.</p>
+                </div>
+              </div>
+
+              <div class="ticket-actions">
+                <a
+                  href="https://www.instagram.com/l.rezende01/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-lime"
+                  id="openIgDirectBtn"
+                >
+                  Copiar e abrir @l.rezende01 ↗
+                </a>
+                <button type="button" class="btn btn-ghost" id="copySummaryBtn">
+                  Apenas copiar mensagem
+                </button>
+                <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+                <p class="ticket-footnote">Ao clicar, o pedido formatado é copiado automaticamente para você colar no Direct.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 07 — DÚVIDAS FREQUENTES (FAQ real de motociclistas)
+         ==================================================================== -->
+    <section class="section-dark" id="duvidas">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-kicker">06 / Tire Suas Dúvidas</span>
+            <h2 class="section-title">
+              Perguntas <span class="accent">Frequentes.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Respostas diretas sobre segurança, cuidados com pintura fosca, tempo de serviço e manutenção.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary>
+              Posso levar a moto com o motor quente?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Sim! Aqui na Estética LR nós aguardamos o resfriamento completo do motor, coletor e discos de freio antes de iniciar qualquer aplicação química ou enxágue, evitando manchas e choque térmico.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              A vitrificação funciona em motos com pintura fosca?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Sim. Utilizamos vitrificador compatível com acabamentos foscos e acetinados — ele intensifica o tom original e protege contra raios UV e sujeira sem deixar a pintura brilhosa.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              A lavagem pode danificar o painel ou a parte elétrica?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Não. Trabalhamos com pressão controlada, proteção nos pontos sensíveis, pincelamento manual nos comandos e secagem final com soprador de ar para não deixar umidade acumulada.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Vocês atendem qualquer cilindrada e estilo de moto?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Sim! Atendemos desde scooters e streets do dia a dia até nakeds, esportivas, custom e big trails. O processo e o orçamento são ajustados ao porte e acabamento de cada moto.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 08 — FAÇA SEU PEDIDO (Bloco Verde Oliva + Card Preto da 1ª imagem)
+         ==================================================================== -->
+    <section class="cta-olive-section">
+      <div class="container">
+        <div class="cta-dark-card" data-reveal>
+          <div>
+            <h2>
+              Faça Seu <span>Pedido</span>
+            </h2>
+            <p class="cta-dark-card__desc">
+              Se você quer ver sua moto com brilho profundo, motor limpo no detalhe e proteção de verdade para rodar, chame a Estética LR agora mesmo.
+            </p>
+
+            <div class="cta-brand-row">
+              <span class="brand-mark">LR</span>
+              <span>Estética LR • @l.rezende01</span>
+            </div>
+
+            <div class="cta-lime-callout">
+              <p>Clique ao lado para falar direto no Instagram e garantir seu horário.</p>
+              <a
+                href="https://www.instagram.com/l.rezende01/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-dark"
+              >
+                Chamar no Instagram
+                <svg class="arrow-diag" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-photo-box">
+            <img src="assets/images/moto-z400-dia.jpg" alt="Kawasaki Z400 pronta após detalhamento na Estética LR" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand">
+            <span class="brand-mark">LR</span>
+            <span class="brand-text">Estética <span>LR</span></span>
+          </a>
+          <p>
+            Estética automotiva especializada em motocicletas. Técnica, proteção e acabamento visual em cada detalhe.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#o-que-fazemos">O Que Fazemos</a></li>
+            <li><a href="#servicos">Catálogo de Serviços</a></li>
+            <li><a href="#padrao-lr">Nosso Estilo</a></li>
+            <li><a href="#galeria">Entregas Reais</a></li>
+            <li><a href="#agendar">Agendamento Online</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato &amp; Redes</h4>
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer">
+                Instagram (@l.rezende01) ↗
+              </a>
+            </li>
+            <li><a href="#agendar">Solicitar orçamento online ↗</a></li>
+            <li><a href="#duvidas">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Estética LR — Estética Automotiva de Motos.</span>
+        <span>Atendimento com hora marcada • <a href="https://www.instagram.com/l.rezende01/" target="_blank" rel="noopener noreferrer" style="color: var(--accent-lime);">@l.rezende01</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox para ampliação das fotos reais -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de foto" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">✕</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
