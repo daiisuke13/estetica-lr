@@ -5,31 +5,32 @@
    ========================================================================== */
 
 :root {
-  /* Paleta suavizada e equilibrada */
-  --bg-dark: #0e100c;
-  --bg-dark-elevated: #141711;
-  --bg-dark-card: #191d15;
-  --bg-dark-card-hover: #20251b;
+  /* Paleta Kawasaki Racing + Garage Tech + Custom & Street */
+  --bg-dark: #0f1419;           /* Preto Azulado / Asfalto */
+  --bg-dark-elevated: #14191f;  /* Preto Carbono elevado */
+  --bg-dark-card: #1a2026;      /* Titânio escuro para cards */
+  --bg-dark-card-hover: #222930;
 
-  /* Verdes mais sóbrios e confortáveis */
-  --bg-olive: #5d6f29;
-  --bg-olive-deep: #4c5c20;
-  --accent-lime: #b7cc52;
-  --accent-lime-hover: #c6da67;
-  --accent-lime-soft: rgba(183, 204, 82, 0.12);
-  --accent-lime-border: rgba(183, 204, 82, 0.28);
+  /* Verde Kawasaki Principal + Fundo Racing */
+  --bg-olive: #3e7517;          /* Verde Kawasaki Racing fechado p/ faixas */
+  --bg-olive-deep: #2c5410;
+  --accent-lime: #69be28;       /* Verde Kawasaki Clássico (Principal) */
+  --accent-lime-hover: #7ad137; /* Hover esportivo */
+  --accent-volt: #ccff00;       /* Detalhes mínimos / selos */
+  --accent-lime-soft: rgba(105, 190, 40, 0.14);
+  --accent-lime-border: rgba(105, 190, 40, 0.34);
 
   /* Textos */
-  --text-light: #f3f5ee;
-  --text-muted: #9da494;
-  --text-dark: #10130d;
-  --text-dark-soft: #2a3022;
+  --text-light: #f0f6fc;        /* Branco Gelo / Puro */
+  --text-muted: #8b949e;        /* Cinza Metálico Claro */
+  --text-dark: #111111;         /* Preto Carbono */
+  --text-dark-soft: #2e3235;    /* Cinza Chumbo / Titânio */
 
   /* Bordas e sombras discretas */
-  --border-dark: rgba(243, 245, 238, 0.09);
-  --border-strong: rgba(243, 245, 238, 0.16);
-  --shadow-card: 0 16px 40px rgba(0, 0, 0, 0.34);
-  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --border-dark: rgba(139, 148, 158, 0.16);
+  --border-strong: rgba(139, 148, 158, 0.28);
+  --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.42);
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.28);
 
   /* Tipografia */
   --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
@@ -131,7 +132,7 @@ button {
 .scroll-progress__bar {
   height: 100%;
   width: 0%;
-  background: var(--accent-lime);
+  background: linear-gradient(90deg, var(--accent-lime), var(--accent-volt));
   transition: width 0.08s linear;
 }
 
@@ -150,7 +151,7 @@ button {
 }
 
 .site-header.is-scrolled {
-  background: rgba(14, 16, 12, 0.88);
+  background: rgba(15, 20, 25, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--border-dark);
@@ -372,7 +373,7 @@ button {
 .mobile-drawer {
   position: fixed;
   inset: var(--header-h) 0 0 0;
-  background: rgba(14, 16, 12, 0.98);
+  background: rgba(15, 20, 25, 0.98);
   backdrop-filter: blur(16px);
   z-index: 95;
   padding: 2rem 1.5rem;
@@ -420,7 +421,7 @@ button {
   padding-bottom: 4.5rem;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 70% 45% at 50% 10%, rgba(93, 111, 41, 0.16) 0%, transparent 70%),
+    radial-gradient(ellipse 70% 45% at 50% 8%, rgba(105, 190, 40, 0.14) 0%, transparent 70%),
     var(--bg-dark);
 }
 
@@ -727,7 +728,7 @@ button {
 
 .pillar-card__top {
   height: 205px;
-  background: rgba(183, 204, 82, 0.22);
+  background: rgba(105, 190, 40, 0.22);
   padding: 10px 10px 0;
   overflow: hidden;
 }
@@ -1520,7 +1521,7 @@ button {
 }
 
 .stars {
-  color: var(--accent-lime);
+  color: var(--accent-volt);
   letter-spacing: 0.1em;
   font-size: 0.86rem;
 }
@@ -1812,7 +1813,7 @@ button {
 /* Painel lateral de Resumo ao Vivo */
 .booking-ticket {
   padding: clamp(1.4rem, 3vw, 2rem);
-  background: rgba(14, 16, 12, 0.55);
+  background: rgba(15, 20, 25, 0.65);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
